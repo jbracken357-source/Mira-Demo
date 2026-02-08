@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #050714; /* Deep Space */
+  overflow: hidden;
+  touch-action: none; /* Prevent scroll on mobile */
+}
+
+/* Optional: Add a subtle grain or gradient to background if needed later */
