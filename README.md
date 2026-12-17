@@ -2,7 +2,9 @@
 
 ![Mira System](https://img.shields.io/badge/Status-Visual%20Pure-ffb347) ![License](https://img.shields.io/badge/License-MIT-blue)
 
-**Mira: The Binary Waltz** is a high-fidelity, interactive 3D web experience that visualizes the eternal dance of a binary star system. 
+**Mira: The Binary Waltz** is a high-fidelity, interactive 3D web experience that visualizes the eternal dance of a binary star system.
+
+The maintained project is `mira-cosmic-river`. This demo keeps its own silent Visual Pure cut. 
 
 Designed with a "Visual Pure" philosophy, it abandons audio to focus entirely on storytelling through color, motion, and light. It combines scientific inspiration with cinematic artistry to create a romantic, meditative cosmic experience.
 
